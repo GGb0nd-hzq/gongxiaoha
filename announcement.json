@@ -1,6 +1,6 @@
 {
-  "enabled": false,
-  "version": "v_1796475708_0c8725",
+  "enabled": true,
+  "version": "v_1796475743_1a3fb6",
   "title": "十分乃至九分重要的通知，请务必仔细阅读",
   "badge": "最新公告",
   "badge_type": "warn",
@@ -15,5 +15,5 @@
   "update_notes": "",
   "custom_apk_url": "",
   "custom_exe_url": "",
-  "updated_at": 1796475708
+  "updated_at": 1796475743
 }
