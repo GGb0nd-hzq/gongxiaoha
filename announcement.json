@@ -1,6 +1,6 @@
 {
-  "enabled": false,
-  "version": "v_1796473164_3976bf",
+  "enabled": true,
+  "version": "v_1796473242_63c667",
   "title": "十分乃至九分重要的通知",
   "badge": "最新公告",
   "badge_type": "warn",
@@ -15,5 +15,5 @@
   "update_notes": "",
   "custom_apk_url": "",
   "custom_exe_url": "",
-  "updated_at": 1796473164
+  "updated_at": 1796473242
 }
