@@ -1,13 +1,13 @@
 {
   "enabled": false,
-  "version": "v_1796461859_3e39fa",
+  "version": "v_1796399570_c208d3",
   "title": "十分乃至九分重要的通知",
   "badge": "最新公告",
   "badge_type": "warn",
   "markdown": "---\n## 欢迎使用工小哈！Ciallo～(∠・ω< )⌒★\n\n支持 **自动巡检进班**、**随堂 PPT 全览** 与 **AI 辅助作答**与**补交功能**GitHub还有win版本，苹果端也在开发中\n# 小范围内享受一下就好了！！！好好听课！！！使用该软件造成的一切后果自负\n> 如有新版更新或重要提示，将在此处第一时间通知大家。此版本经确认可以实现破解动态码、超时补交功能，对于其他功能代码已实现还未亲自实践，欢迎各位经使用后进行反馈，反馈请加群**171924699**\n*扫码登录的话最好能把微信小屏化，截屏后扫码（保证应用页面为主页面打开，** 切屏很难登录成功 **，或者去官方页面使用手机号验证码登录，然后将验证码复制过来）*\n\n---\n\n*感谢aksd和黑白熊的测试*",
   "action_label": "github仓库连接（给个star吧求求🙏）",
   "action_url": "https://github.com/GGb0nd-hzq/gongxiaoha",
-  "kill_switch": true,
+  "kill_switch": false,
   "kill_title": "这是一项测试",
   "kill_markdown": "当前应用已由维护者暂停运行，感谢你的理解与支持。",
   "min_version": "",
@@ -15,5 +15,5 @@
   "update_notes": "",
   "custom_apk_url": "",
   "custom_exe_url": "",
-  "updated_at": 1796461859
+  "updated_at": 1796471624
 }
