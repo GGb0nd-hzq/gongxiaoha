@@ -1,6 +1,6 @@
 {
   "enabled": false,
-  "version": "v_1796475645_6cb340",
+  "version": "v_1796475708_0c8725",
   "title": "十分乃至九分重要的通知，请务必仔细阅读",
   "badge": "最新公告",
   "badge_type": "warn",
@@ -10,10 +10,10 @@
   "kill_switch": false,
   "kill_title": "这是一项测试，马上就恢复",
   "kill_markdown": "当前应用已由维护者暂停运行，感谢你的理解与支持。",
-  "min_version": "2.3.4",
-  "latest_version": "2.3.4",
+  "min_version": "",
+  "latest_version": "",
   "update_notes": "",
   "custom_apk_url": "",
   "custom_exe_url": "",
-  "updated_at": 1796475682
+  "updated_at": 1796475708
 }
