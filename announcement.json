@@ -1,19 +1,11 @@
 {
   "enabled": true,
-  "version": "v_1796955487_ad8884",
-  "title": "沉重缅怀",
+  "version": "v_1796983123_f489d7",
+  "title": "无",
   "badge": "最新公告",
-  "badge_type": "warn",
-  "markdown": "## 结束了\n**动态码签到功能失效**，想来也是必然的，我第一次看到这个漏洞就觉得雨课堂太草台班子了，这段时间大规模的滥用、传播和收费，官方修复是难免的\n\n*感谢aksd、黑白熊和阿琪的测试*\n或许我还会继续开发，可以进群等我的最新消息171924699",
+  "badge_type": "info",
+  "markdown": "请忽视这个公告，这只是一个测试公告。\n———————aksd",
   "action_label": "github仓库连接（给个star吧求求🙏）",
   "action_url": "https://github.com/GGb0nd-hzq/gongxiaoha",
-  "kill_switch": false,
-  "kill_title": "这是一项测试，马上就恢复",
-  "kill_markdown": "当前应用已由维护者暂停运行，感谢你的理解与支持。",
-  "min_version": "",
-  "latest_version": "",
-  "update_notes": "",
-  "custom_apk_url": "",
-  "custom_exe_url": "",
-  "updated_at": 1796955487
+  "updated_at": 1796983191
 }
