@@ -1,11 +1,11 @@
 {
   "enabled": true,
-  "version": "v_1796983123_f489d7",
+  "version": "v_1796983367_973824",
   "title": "无",
   "badge": "最新公告",
   "badge_type": "info",
-  "markdown": "请忽视这个公告，这只是一个测试公告。\n———————aksd",
+  "markdown": "请忽视这个公告，这只是一个测试公告。\n———————aksd\n哦对了，目前动态码不可用,雨课堂你会一直顺。",
   "action_label": "github仓库连接（给个star吧求求🙏）",
   "action_url": "https://github.com/GGb0nd-hzq/gongxiaoha",
-  "updated_at": 1796983191
+  "updated_at": 1796983367
 }
