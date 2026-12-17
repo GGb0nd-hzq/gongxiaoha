@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "version": "v_1797511829_73ec8c",
+  "version": "v_1797516586_8a7790",
   "title": "地狱归来",
   "badge": "最新公告",
   "badge_type": "warn",
@@ -20,10 +20,10 @@
     "title": "欢迎使用工小哈！！",
     "badge": "置顶公告",
     "badge_type": "warn",
-    "markdown": "本项目目前支持AI答题，免动态码签到，课内补交超时题目，PPT全览\n注意最好自己测试一遍各功能！尤其是动态码！\n*相关问题反馈请加群171924699*",
+    "markdown": "本项目目前支持AI答题，免动态码签到，课内补交超时题目，PPT全览\n登录时请扫完码立刻切屏回来\n*相关问题反馈请加群171924699*",
     "action_label": "github仓库连接（给个star吧求求🙏）",
     "action_url": "https://github.com/GGb0nd-hzq/gongxiaoha",
-    "updated_at": 1797511829
+    "updated_at": 1797516586
   },
-  "updated_at": 1797511829
+  "updated_at": 1797516586
 }
